@@ -123,21 +123,6 @@ Used `statsmodels.stats.proportion.proportions_ztest` with `alternative='larger'
 
 ---
 
-## 🚀 How to Run
-
-```bash
-# Clone the repository
-git clone https://github.com/your-username/ab-testing-analysis.git
-cd ab-testing-analysis
-
-# Install dependencies
-pip install pandas numpy matplotlib seaborn statsmodels scipy
-
-# Launch the notebook
-jupyter notebook ztest_propations_and_chi2_test.ipynb
-```
-
-> **Note:** Update the dataset path in the notebook to match your local file location before running.
 
 ---
 
